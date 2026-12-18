@@ -1,5 +1,5 @@
 {
- "dikemas": "2026-12-18T19:05:32.848Z",
+ "dikemas": "2026-12-18T22:55:20.026Z",
  "artikel": [
   {
    "tajuk": "Am : Wartawan Bernama Radio Raih Anugerah Liputan Media Terbaik Majlis Pengiktirafan ARPA 2026",
@@ -89,6 +89,15 @@
    "ringkasan": "KUALA LUMPUR, 18 Dis (Bernama) -- Aktiviti ekonomi domestik yang berterusan, momentum pelaburan serta daya tahan ekonomi yang kekal kukuh di tengah-tengah ketidaktentuan global, dijangka memacu ekonomi Malaysia tumbuh me",
    "gambar": "",
    "sumber": "Bernama",
+   "bahasa": "BM"
+  },
+  {
+   "tajuk": "SINAR HARIAN 19 DISEMBER 2026",
+   "pautan": "https://www.sinarharian.com.my/article/809214/e-paper/e-daily/sinar-harian-19-disember-2026",
+   "tarikh": "Sat, 19 Dec 2026 06:00:00 +0800",
+   "ringkasan": "",
+   "gambar": "",
+   "sumber": "Sinar Harian",
    "bahasa": "BM"
   },
   {
@@ -186,15 +195,6 @@
    "pautan": "https://www.sinarharian.com.my/article/809217/berita/sukan/bukan-malam-aliff-rakib",
    "tarikh": "Fri, 18 Dec 2026 21:14:00 +0800",
    "ringkasan": "JAGUH Muay Thai negara, Ahmad Nor Iman Aliff Rakib gagal mempertahankan kejuaraan dunia strawweight Muay Thai ONE Championship selepas tewas kepada pencabar dari Lubnan, Abdallah Ondash menerusi keputusan sebulat suara j",
-   "gambar": "",
-   "sumber": "Sinar Harian",
-   "bahasa": "BM"
-  },
-  {
-   "tajuk": "'Kenapa Rayer begitu kalut apabila UMNO bermesyuarat?' - Mohd Hilmi",
-   "pautan": "https://www.sinarharian.com.my/article/809216/berita/politik/kenapa-rayer-begitu-kalut-apabila-umno-bermesyuarat---mohd-hilmi",
-   "tarikh": "Fri, 18 Dec 2026 20:41:00 +0800",
-   "ringkasan": "GEORGE TOWN - UMNO tidak perlu mendapatkan kebenaran DAP untuk mengadakan mesyuarat atau membincangkan hala tuju politik parti itu, sebaliknya Ahli Parlimen Jelutong, RSN Rayer diminta memberikan perhatian kepada isu dal",
    "gambar": "",
    "sumber": "Sinar Harian",
    "bahasa": "BM"
@@ -313,8 +313,8 @@
    "tarikh": "Fri, 18 Dec 2026 14:53:25 +0000",
    "ringkasan": "Pertumbuhan ekonomi Malaysian dijangka mencecah 4.6% pada 2027, menurut IMF. (Gambar Bernama) KUALA LUMPUR: Aktiviti ekonomi domestik yang berterusan, momentum pelaburan serta daya tahan ekonomi yang kekal kukuh di tenga",
    "gambar": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/048d628a-kl-skyline-resize-bernamapic-121025.webp",
-   "sumber": "FMT",
-   "bahasa": "EN"
+   "sumber": "FMT Bahasa",
+   "bahasa": "BM"
   },
   {
    "tajuk": "Digitalisasi tutup ruang ketirisan subsidi",
@@ -322,8 +322,8 @@
    "tarikh": "Fri, 18 Dec 2026 14:47:33 +0000",
    "ringkasan": "Subsidi kerajaan antara instrumen penting dalam memastikan kebajikan rakyat terus terpelihara, khususnya ketika mendepani peningkatan kos sara hidup. Di Malaysia, subsidi barangan kawalan termasuk minyak masak, padi dan ",
    "gambar": "https://media.freemalaysiatoday.com/v3/2026/11/a85ca2e6-c7d4-44b4-b01e-9d9683cc6c2b-Aplikasi-eCOSS-minyak-masak-bernamapic-301126.jpg",
-   "sumber": "FMT",
-   "bahasa": "EN"
+   "sumber": "FMT Bahasa",
+   "bahasa": "BM"
   },
   {
    "tajuk": "Penurunan hantaran didakwa fitnah tertakluk penilaian platform",
@@ -398,6 +398,51 @@
    "bahasa": "BM"
   },
   {
+   "tajuk": "NY judge sentences Mangione to 35 years in prison over health exec killing",
+   "pautan": "https://www.nst.com.my/world/world/2026/12/1602123/ny-judge-sentences-mangione-35-years-prison-over-health-exec-killing",
+   "tarikh": "Sat, 19 Dec 2026 06:41:27 +0800",
+   "ringkasan": "NEW YORK: Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a \"targeted assassination\". ",
+   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/0943CE83CBCC2E84193CE591E198A587_data_0.jpg",
+   "sumber": "NST",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Lazio hit six at Frosinone to consolidate Serie A lead, Inter keep pace",
+   "pautan": "https://www.nst.com.my/sports/football/2026/12/1602116/lazio-hit-six-frosinone-consolidate-serie-lead-inter-keep-pace",
+   "tarikh": "Sat, 19 Dec 2026 06:32:45 +0800",
+   "ringkasan": "ROME: Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at high-flying Frosinone, while Nicolo Barella scored twice as Inter Milan beat Lecce 5-1 to stay within sight of the Romans. With",
+   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/4A3B38AD1DF0279190B74F69AB59C847_data_1.jpg",
+   "sumber": "NST",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Festive cheer as Bayern back on the winning trail against Bremen",
+   "pautan": "https://www.nst.com.my/sports/football/2026/12/1602113/festive-cheer-bayern-back-winning-trail-against-bremen",
+   "tarikh": "Sat, 19 Dec 2026 06:30:58 +0800",
+   "ringkasan": "MUNICH: Bayern Munich head into the festive break on the back of a much-improved performance after goals from Luis Diaz and Dayot Upamecano secured a 2-0 Bundesliga victory over Werder Bremen on Friday. Bayern climb to s",
+   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/F0240E10DFF18BC479FF5DCE47C5BA70_data_0.jpg",
+   "sumber": "NST",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+   "pautan": "https://www.nst.com.my/world/world/2026/12/1602109/trump-threatens-pull-troops-south-korea-unless-seoul-pays-more",
+   "tarikh": "Sat, 19 Dec 2026 06:22:40 +0800",
+   "ringkasan": "WASHINGTON: President Donald Trump on Friday threatened to withdraw US troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the United States, escalating pressure on a k",
+   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/A5BFF5AC3A99A3477CC30A35065D5D00_data_0.jpg",
+   "sumber": "NST",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Pyramids' 21-match winning streak ends after Hilal draw",
+   "pautan": "https://www.nst.com.my/sports/football/2026/12/1602107/pyramids-21-match-winning-streak-ends-after-hilal-draw",
+   "tarikh": "Sat, 19 Dec 2026 06:12:04 +0800",
+   "ringkasan": "JOHANNESBURG: Pyramids' 21-match winning run in all competitions this season ended on Friday in Cairo, where the Egyptian club drew 1-1 with Sudanese visitors Al Hilal in the CAF Champions League. In another matchday thr",
+   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/A63CC56698C3447451DF656FAD1E06EF_data.jpg",
+   "sumber": "NST",
+   "bahasa": "EN"
+  },
+  {
    "tajuk": "WEC IESF 2026: Malaysia's PUBG Mobile team remain fifth after second day",
    "pautan": "https://www.nst.com.my/sports/esports/2026/12/1602105/wec-iesf-2026-malaysias-pubg-mobile-team-remain-fifth-after-second",
    "tarikh": "Sat, 19 Dec 2026 00:14:22 +0800",
@@ -457,51 +502,6 @@
    "tarikh": "Fri, 18 Dec 2026 23:38:05 +0800",
    "ringkasan": "CYBERJAYA: Education Minister Datuk Seri Fadhlina Sidek hopes the book industry will publish more original Malay science and technology works for young readers next year. She wants Perbadanan Kota Buku (Kota Buku) to str",
    "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/B62AF3A1C3A46C71D60C062DB6688923_data_0.jpg",
-   "sumber": "NST",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "Small traders worried 0.5pc TNG e-wallet merchant fee will hit earnings",
-   "pautan": "https://www.nst.com.my/news/nation/2026/12/1602090/small-traders-worried-05pc-tng-e-wallet-merchant-fee-will-hit-earnings",
-   "tarikh": "Fri, 18 Dec 2026 23:33:21 +0800",
-   "ringkasan": "SEREMBAN: Hawkers and small traders in Negri Sembilan are concerned that the 0.5 per cent merchant fee on payments made through Touch 'n Go (TNG) e-wallet, effective Jan 1, 2027, will affect their earnings as they operat",
-   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/9270D40AE345F924DA57C0A37B9BA156_data_0.jpg",
-   "sumber": "NST",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "Public service reform key to Malaysia's economic transformation: Shamsul Azri",
-   "pautan": "https://www.nst.com.my/news/nation/2026/12/1602088/public-service-reform-key-malaysias-economic-transformation-shamsul",
-   "tarikh": "Fri, 18 Dec 2026 23:30:53 +0800",
-   "ringkasan": "SHAH ALAM: Public service reform is part of Malaysia's economic transformation and national development agenda, said Chief Secretary to the Government Tan Sri Shamsul Azri Abu Bakar. Shamsul Azri said it should not be vi",
-   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/C27C1067BA224EB685A8BEF79A4F0EA6_data.jpg",
-   "sumber": "NST",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "AI-driven airline pricing raises questions over fair fares, passenger data",
-   "pautan": "https://www.nst.com.my/opinion/columnists/2026/12/1602086/ai-driven-airline-pricing-raises-questions-over-fair-fares",
-   "tarikh": "Fri, 18 Dec 2026 23:30:09 +0800",
-   "ringkasan": "AIRLINES worldwide are increasingly using artificial intelligence (AI) to squeeze more revenue from their flights, raising concerns about whether passengers are getting a fair deal and how airlines use their personal dat",
-   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/61661BD81747E4E0828C1E38A905B520_data_0.jpg",
-   "sumber": "NST",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "Sarawak needs talent, not just numbers, to fuel economic ambitions",
-   "pautan": "https://www.nst.com.my/opinion/columnists/2026/12/1602084/sarawak-needs-talent-not-just-numbers-fuel-economic-ambitions",
-   "tarikh": "Fri, 18 Dec 2026 23:15:10 +0800",
-   "ringkasan": "CAN Sarawak realistically double its current population from 2.6 million people to five million any time soon? That is the growth trajectory that Sarawak's reelected Premier Tan Sri Abang Johari Openg announced recently ",
-   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/5E5D7E9A5814F9F8D50BF6FEB8719DF9_data_0.jpg",
-   "sumber": "NST",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "US denies Trump criticised Taiwan leader in talks with Xi",
-   "pautan": "https://www.nst.com.my/world/world/2026/12/1602082/us-denies-trump-criticised-taiwan-leader-talks-xi",
-   "tarikh": "Fri, 18 Dec 2026 23:05:38 +0800",
-   "ringkasan": "WASHINGTON: The United States said Friday that a quote about Taiwan's president, attributed to Donald Trump by China's foreign ministry, was inaccurate, adding that Washington's policy on the island is unchanged. The US ",
-   "gambar": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/listing-featured/EF46694A3FE7B0F4CCB9F154E72309C7_data_0.jpg",
    "sumber": "NST",
    "bahasa": "EN"
   },
@@ -596,6 +596,51 @@
    "bahasa": "EN"
   },
   {
+   "tajuk": "US stocks close higher for third day but Micron weighs on chip rally",
+   "pautan": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally",
+   "tarikh": "Fri, 18 Dec 2026 21:53:00 +0000",
+   "ringkasan": "For the week, the S&P 500 gained 3.33%, the Nasdaq rose 5.51% and the Dow climbed 1.19%. (AFP pic) NEW YORK: US stocks closed higher to extend their rally for a third straight day on Friday, led in part by gains in consu",
+   "gambar": "https://media.freemalaysiatoday.com/wp-content/uploads/2026/07/112f18d6-afp__20240820__2167560269__v1__midres__marketsopentuesdaymorningaftersp500posts8thst_1_cropped.webp",
+   "sumber": "FMT",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "NY judge sentences Mangione to 35 years prison in health CEO killing",
+   "pautan": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/ny-judge-sentences-mangione-to-35-years-prison-in-health-ceo-killing",
+   "tarikh": "Fri, 18 Dec 2026 21:47:12 +0000",
+   "ringkasan": "Luigi Mangione's defence argued that a severe back injury he suffered in a surfing accident fuelled his anger at the US healthcare industry. (AFP pic) NEW YORK: Luigi Mangione was jailed for 35 years Friday on federal st",
+   "gambar": "https://media.freemalaysiatoday.com/v3/2026/08/71820e06-7946-47b3-a051-2c859adc5c9c-AFP__20260811__C4E67QJ__v2__HighRes__LuigiMangioneAppearsInNyCourtForPreTrialHea.webp",
+   "sumber": "FMT",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Flooding submerges Paraguayan village, displaces thousands nationwide",
+   "pautan": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/flooding-submerges-paraguayan-village-displaces-thousands-nationwide",
+   "tarikh": "Fri, 18 Dec 2026 21:32:04 +0000",
+   "ringkasan": "An aerial photograph shows flooding in the 'Banado Sur' area of Asuncion. (EPA Images pic) NANAWA: Flooding powered by the El Nino weather phenomenon displaced tens of thousands of people around Paraguay and submerged al",
+   "gambar": "https://media.freemalaysiatoday.com/v3/2026/12/0fcbaafb-54d0-4d29-80d1-2dcb4c608101-EPA-Images---Paraguay---Flooding---19122026.webp",
+   "sumber": "FMT",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "US blacklists Megaspeed Indonesia",
+   "pautan": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia",
+   "tarikh": "Fri, 18 Dec 2026 21:21:22 +0000",
+   "ringkasan": "Cloud computing provider Megaspeed's Malaysia, Singapore and Thailand divisions were added to the Entity List weeks ago. (Reuters pic) SAN FRANCISCO: The US commerce department on Friday blacklisted dozens of entities ar",
+   "gambar": "https://media.freemalaysiatoday.com/v3/2026/11/7bb832f5-4a63-42dc-b094-11e2ce23fd49-Megaspeed-Nvidia-Reuters-14112026-.webp",
+   "sumber": "FMT",
+   "bahasa": "EN"
+  },
+  {
+   "tajuk": "Lazio scores six at Frosinone to consolidate Serie A lead",
+   "pautan": "https://www.freemalaysiatoday.com/category/sports/2026/12/19/lazio-scores-six-at-frosinone-to-consolidate-serie-a-lead",
+   "tarikh": "Fri, 18 Dec 2026 21:06:00 +0000",
+   "ringkasan": "Lazio's Nicolo Rovella (left) in action against Frosinone's Patrizio Masini during their Serie A match. (EPA Images pic) ROME: Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at high-f",
+   "gambar": "https://media.freemalaysiatoday.com/v3/2026/12/5d69f092-aeb2-419f-9f29-554e9d645643-EPA-Images---Frosinone---Lazio---19122026.webp",
+   "sumber": "FMT",
+   "bahasa": "EN"
+  },
+  {
    "tajuk": "PN’s partners must be sincere, says Hamzah",
    "pautan": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/pn-s-partner-must-be-sincere-says-hamzah",
    "tarikh": "Fri, 18 Dec 2026 16:04:00 +0000",
@@ -637,33 +682,6 @@
    "tarikh": "Fri, 18 Dec 2026 15:20:45 +0000",
    "ringkasan": "Israeli prime minister Gadi Eisenkot ousted Benjamin Netanyahu's hard-right government on Dec 10 with a broad left-to-right coalition backed by Arab Israelis. (EPA Images pic) JERUSALEM: Israeli troops will not withdraw ",
    "gambar": "https://media.freemalaysiatoday.com/v3/2026/12/088c01d2-4f6c-451b-9386-864a2d6d5d55-14513000_cropped_1.webp",
-   "sumber": "FMT",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "IMF projects slower growth rate of 4.6% in 2027",
-   "pautan": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/imf-projects-slower-growth-rate-of-4-6-in-2027",
-   "tarikh": "Fri, 18 Dec 2026 15:15:00 +0000",
-   "ringkasan": "Malaysia’s position as a net energy exporter had provided notable benefits from higher global energy prices, said the IMF. (EPA Images pic) PETALING JAYA: Malaysia's economic growth is projected to moderate to 4.6% in 20",
-   "gambar": "https://media.freemalaysiatoday.com/wp-content/uploads/2025/10/7795bc3f-port-klang.jpg",
-   "sumber": "FMT",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "Marseille handed suspended European ban, ordered to play behind closed doors",
-   "pautan": "https://www.freemalaysiatoday.com/category/sports/2026/12/18/marseille-handed-suspended-european-ban-ordered-to-play-behind-closed-doors",
-   "tarikh": "Fri, 18 Dec 2026 15:06:33 +0000",
-   "ringkasan": "Fights erupted between supporters of Marseille (left) and Levski Sofia (right) ahead of the Uefa Europa League league-phase match between Olympique de Marseille and Levski Sofia in Marseille, France. (EPA Images pic) MAR",
-   "gambar": "https://media.freemalaysiatoday.com/v3/2026/11/8bec4850-b77c-473d-a942-39e6188c6a87-Marseille-Levski-Sofia-EPA.jpg",
-   "sumber": "FMT",
-   "bahasa": "EN"
-  },
-  {
-   "tajuk": "15 women, children drown as migrant boat hits rocks off Lampedusa",
-   "pautan": "https://www.freemalaysiatoday.com/category/world/2026/12/18/15-women-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
-   "tarikh": "Fri, 18 Dec 2026 14:51:53 +0000",
-   "ringkasan": "Italian officials stand near the bodies of migrants after a rubber dinghy hit rocks off Cala Maluk bay on Lampedusa overnight. (EPA Images pic) ROME: At least 15 women and children drowned on Friday after their rubber di",
-   "gambar": "https://media.freemalaysiatoday.com/v3/2026/12/a25759cf-4fed-4574-8e32-44b7f8d7b7fa-14531526_cropped_1.webp",
    "sumber": "FMT",
    "bahasa": "EN"
   },
